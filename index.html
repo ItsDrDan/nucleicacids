@@ -1362,9 +1362,9 @@ var generate = function (topic, opts) { return GENERATORS[topic](opts || {}); };
 const $ = id => document.getElementById(id);
 /* OpenStax-style equations (games/brand/mathfmt.v1.js, display only: answers and grading never read this).
    MD = worked answers and reasons (hydrogen-bond and codon counts like 4 A–T pairs × 2 + 1 G–C pair × 3 = 8 + 3 = 11 become centered lines),
-   MT = prompts, choices, hints. No italic variables here. chem:false because base and codon changes (T → A, GUC → GUU) are not chemical equations;
-   "end" keeps strand-end lines (5′ end = phosphate) as prose. If the centered layout would drop a character, the text stays inline. */
-if (window.ddMath) ddMath.config({ vars: [], chem: false, prose: ['end'] });
+   MT = prompts, choices, hints. No italic variables here. Base and codon changes (T → A, GUC → GUU) and strand ends
+   (5′ end = phosphate) stay in the sentence. If the centered layout would drop a character, the text stays inline. */
+if (window.ddMath) ddMath.config({ vars: [], chem: true });
 const MD = h => { if (!window.ddMath || !h) return h; const o = ddMath.disp(h); return ddMath.verify(h, o).length ? ddMath.ts(h) : o; }, MT = h => window.ddMath ? ddMath.ts(h) : h;
 const BADGE = n => `https://itsdrdan.github.io/games/brand/badges/${n}.webp`;
 const ico = n => (window.ddIcon ? window.ddIcon(n) : '');
