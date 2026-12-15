@@ -9,8 +9,8 @@ Study game for CHEM 3B nucleic acids and protein synthesis. Planned home: https:
 - Links: `?topic=<id>` opens one topic (e.g. `?topic=transcribe`, `?topic=codons`, `?topic=mutations`); `?mode=blocks|structure|copy|protein|final` opens a whole option. `?course=3B` is accepted and ignored.
 - `meta.json` is the study hub card.
 
-- Current version: **1.1** (2026-12-08).
-- Changelog: 1.1 (2026-12-08) OpenStax-style equations: worked answers put hydrogen-bond and codon counts on their own centered lines (4 A–T pairs × 2 + 1 G–C pair × 3 = 8 + 3 = 11), using the shared `games/brand/mathfmt.v1.js` (display only; base and codon changes such as GUC → GUU stay in the sentence).
+- Current version: **1.2** (2026-12-15).
+- Changelog: 1.2 (2026-12-15) Desktop layout (1100 px and wider: laptops and desktops). The topic picker runs down the left and the play card sits beside it, so a question shows on the first screen (the card starts at about 300 px instead of 800 to 1,060). Skill Check Prep, "practice missed" and ?topic= links now scroll through the shared ddView helper, so they also move the page inside Canvas. Phones and tablets are unchanged. 1.1 (2026-12-08) OpenStax-style equations: worked answers put hydrogen-bond and codon counts on their own centered lines (4 A–T pairs × 2 + 1 G–C pair × 3 = 8 + 3 = 11), using the shared `games/brand/mathfmt.v1.js` (display only; base and codon changes such as GUC → GUU stay in the sentence).
 - Tests: `node tools/check-mathfmt.js` generates every topic and checks the equation layout never changes the wording (also run by `run-checks.js`).
 
 Game design and chemistry by ItsDrDan. Code written with AI assistance (Claude) and checked by the author. © ItsDrDan, all rights reserved; free to play, reuse by permission only (see LICENSE).
